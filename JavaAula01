@@ -1,1 +1,27 @@
+public class AulaJava01{
+ public static void main(String[] args) {
+     
+    System.out.println("Argentino01");
 
+    int x = 2;
+    int y = 6;
+    double a = 22.3;
+    double b = 33.4;
+
+    System.out.println(x + y);
+
+    System.out.println(x * y);
+
+    System.out.println(x - y);
+
+    System.out.println(b / x);
+
+    System.out.println(a + b);
+
+    if(x > y){
+        System.out.println("e maior");
+    }
+    else{System.out.println("x e menor que y");}
+
+}
+}
